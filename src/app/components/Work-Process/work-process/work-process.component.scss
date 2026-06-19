@@ -1,0 +1,277 @@
+/* ===========================
+   HOW WE WORK SECTION
+=========================== */
+
+.work-section {
+    padding: 100px 0;
+    overflow: hidden;
+    background: #f3f3f3;
+}
+
+.section-title {
+    font-family: Host Grotesk;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    opacity: 1;
+    color: #1E1E1E;
+}
+
+/* ===========================
+   PROCESS WRAPPER
+=========================== */
+
+.process-wrapper {
+    position: relative;
+}
+
+.process-item {
+    position: relative;
+    text-align: center;
+}
+
+/* ===========================
+   STEP NUMBER
+=========================== */
+
+.step-number {
+    font-family: Host Grotesk;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    width: 12px;
+    height: 21px;
+    opacity: 1;
+    color: #000000;
+}
+
+/* ===========================
+   ICON BOX
+=========================== */
+
+.icon-box {
+    width: 110px;
+    height: 110px;
+    background: #ffffff;
+    border-radius: 50%;
+    margin: 0 auto 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-circle {
+    width: 55px;
+    height: 55px;
+    background: #6c4cf6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-circle img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+/* ===========================
+   TEXT
+=========================== */
+
+.process-item h3 {
+    font-family: Space Grotesk;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    width: 219px;
+    height: auto;
+    opacity: 1;
+    color: #000000;
+
+
+}
+
+.process-item p {
+    font-family: Space Grotesk;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    width: 219px;
+    height: auto;
+    opacity: 1;
+    color: #000000;
+
+
+}
+
+/* ===========================
+   DOTTED CURVE IMAGE
+=========================== */
+
+.curve {
+    position: absolute;
+    top: 18px;
+    right: -95px;
+    width: 160px;
+    z-index: 1;
+}
+
+.curve img {
+    width: 100%;
+    display: block;
+    width: 135px;
+    height: 33px;
+    top: 134px;
+    left: 219px;
+    opacity: 1;
+}
+
+.curve-up {
+    transform: rotate(0deg);
+}
+
+.curve-down {
+    transform: rotate(0deg);
+}
+
+/* ===========================
+   TABLET
+=========================== */
+@media (max-width: 991px) {
+    .work-section {
+        padding: 80px 0;
+    }
+
+    .section-title {
+        width: 100%;
+        height: auto;
+        font-size: 28px;
+        line-height: 1.4;
+        margin-bottom: 50px;
+    }
+
+    .process-item {
+        margin-bottom: 60px;
+    }
+
+    .step-number {
+        width: auto;
+        height: auto;
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .icon-box {
+        width: 100px;
+        height: 100px;
+        margin-bottom: 25px;
+    }
+
+    .icon-circle {
+        width: 52px;
+        height: 52px;
+    }
+
+    .icon-circle img {
+        width: 26px;
+        height: 26px;
+    }
+
+    .process-item h3 {
+        width: 100%;
+        height: auto;
+        font-size: 22px;
+        line-height: 1.4;
+        margin-bottom: 15px;
+    }
+
+    .process-item p {
+        width: 100%;
+        height: auto;
+        font-size: 16px;
+        line-height: 26px;
+        margin: 0 auto;
+    }
+
+    .curve {
+        display: none;
+    }
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+@media (max-width: 767px) {
+    .work-section {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        width: 100%;
+        height: auto;
+        font-size: 24px;
+        line-height: 1.4;
+        margin-bottom: 40px;
+    }
+
+    .process-item {
+        margin-bottom: 50px;
+    }
+
+    .step-number {
+        width: auto;
+        height: auto;
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .icon-box {
+        width: 90px;
+        height: 90px;
+        margin-bottom: 20px;
+    }
+
+    .icon-circle {
+        width: 46px;
+        height: 46px;
+    }
+
+    .icon-circle img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .process-item h3 {
+        width: 100%;
+        height: auto;
+        font-size: 20px;
+        line-height: 1.4;
+        margin-bottom: 12px;
+    }
+
+    .process-item p {
+        width: 100%;
+        height: auto;
+        font-size: 15px;
+        line-height: 24px;
+        margin: 0 auto;
+    }
+
+    .curve {
+        display: none;
+    }
+}

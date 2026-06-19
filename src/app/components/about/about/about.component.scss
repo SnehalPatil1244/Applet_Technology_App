@@ -1,0 +1,263 @@
+.about-section {
+    background: #f4f4f6;
+    overflow: hidden;
+    padding: 140px 0;
+    height: 100vh;
+}
+
+.image-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.purple-bg {
+    position: absolute;
+    top: 15px;
+    right: -15px;
+    width: 100%;
+    height: 100%;
+    background: #cdb9ff;
+    border-radius: 12px;
+    z-index: 0;
+}
+
+.main-image {
+    position: relative;
+    height: auto;
+    z-index: 2;
+    border-radius: 12px;
+    width: 100%;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.experience-card {
+    position: absolute;
+    left: -20px;
+    bottom: -25px;
+    z-index: 3;
+
+    background: #5e3bdb;
+    color: white;
+
+    min-width: 160px;
+    padding: 22px 25px;
+    border-radius: 18px;
+
+    box-shadow: 0 15px 30px rgba(94, 59, 219, 0.25);
+
+    h2 {
+        margin: 0;
+        font-size: 42px;
+        font-weight: 700;
+    }
+
+    p {
+        margin: 0;
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+}
+
+.about-title {
+    font-family: Space Grotesk;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    width: 522;
+    height: 76;
+    opacity: 1;
+    color: #1E1E1E;
+}
+
+.about-description {
+    font-family: Space Grotesk;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    width: 654px;
+    height: 92px;
+    opacity: 1;
+
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+
+    i {
+        color: #5E3BDB;
+        font-size: 20px;
+        width: 20;
+        height: 20;
+        angle: 0 deg;
+        opacity: 1;
+
+    }
+
+    span {
+        color: #191A2B;
+        font-family: Inter;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0px;
+        vertical-align: middle;
+        width: 221.25;
+        height: 24;
+        opacity: 1;
+
+    }
+}
+
+.view-btn {
+    width: 155px;
+    height: 44px;
+    gap: 10px;
+    opacity: 1;
+    border-radius: 25px;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    background: #5E3BDB;
+    color: #f4f4f6;
+
+
+
+
+    &:hover {
+        background: #4d2bc5;
+        color: white;
+    }
+}
+
+.about-content {
+    padding-left: 50px;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+    .about-section {
+        padding: 70px 0;
+    }
+
+    .about-content {
+        padding-left: 0;
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    .about-title {
+        width: 100%;
+        height: auto;
+        font-size: 28px;
+        line-height: 1.4;
+    }
+
+    .about-description {
+        width: 100%;
+        height: auto;
+        font-size: 17px;
+        line-height: 28px;
+        margin-bottom: 30px;
+    }
+
+    .feature-list {
+        justify-content: center;
+    }
+
+    .feature-item {
+        justify-content: center;
+    }
+
+    .image-wrapper {
+        display: block;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .experience-card {
+        left: 15px;
+        bottom: -20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .about-section {
+        padding: 60px 0;
+    }
+
+    .about-content {
+        padding-left: 0;
+        margin-top: 35px;
+        text-align: center;
+    }
+
+    .about-title {
+        width: 100%;
+        height: auto;
+        font-size: 24px;
+        line-height: 1.4;
+        margin-bottom: 20px;
+    }
+
+    .about-description {
+        width: 100%;
+        height: auto;
+        font-size: 16px;
+        line-height: 28px;
+        margin-bottom: 25px;
+    }
+
+    .image-wrapper {
+        display: block;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .main-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .experience-card {
+        min-width: 110px;
+        padding: 14px 16px;
+        left: 10px;
+        bottom: -15px;
+    }
+
+    .experience-card h2 {
+        font-size: 24px;
+    }
+
+    .experience-card p {
+        font-size: 11px;
+    }
+
+    .feature-item {
+        justify-content: flex-start;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .feature-item span {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .view-btn {
+        width: 100%;
+        max-width: 220px;
+        margin-top: 25px;
+    }
+}
